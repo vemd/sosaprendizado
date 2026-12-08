@@ -1,6 +1,6 @@
 # SosAprendizado · apresentação
 
-Landing page pública da SosAprendizado. O código da aplicação e as credenciais ficam fora deste repositório.
+Landing page pública da SosAprendizado em Angola. A idade mínima é 14 anos. Os cursos destinam-se a alunos a partir da 10.ª classe. Dos 14 aos 17 anos, um adulto responsável cria e gere a conta. O código da aplicação e as credenciais ficam fora deste repositório.
 
 O GitHub Pages publica esta página a partir da raiz do ramo `main`. O domínio canónico é `sosaprendizado.com`, definido no ficheiro `CNAME`.
 
